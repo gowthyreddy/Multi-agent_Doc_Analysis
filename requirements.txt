@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+faiss-cpu
+langchain
+langchain-ollama
+langchain-community
+langgraph
+deepeval
+langsmith
+pypdf
+python-multipart
+numpy
+scikit-learn
